@@ -22,10 +22,10 @@ load("@bazel_tools//tools/build_defs/repo:http.bzl", "http_archive")
 # 1. Determine SHA256 `wget https://github.com/envoyproxy/envoy/archive/$COMMIT.tar.gz && sha256sum $COMMIT.tar.gz`
 # 2. Update .bazelversion, envoy.bazelrc and .bazelrc if needed.
 #
-# Commit date: 2026-11-25
-ENVOY_SHA = "f6648bc96d13a51b271ab3f76099863011fe73d3"
+# Commit date: 2026-11-30
+ENVOY_SHA = "7031129d855a99eccad3317eec9435011a131b11"
 
-ENVOY_SHA256 = "5ae9cdf86fafe16ebfb5cccab75f85aadcbce245dbc871650cd2772f677e94fe"
+ENVOY_SHA256 = "11704521e0b1cf902f2611c44aa0fcba5ff9e34f3a98cb3edf5d2838d2b1e147"
 
 ENVOY_ORG = "envoyproxy"
 
