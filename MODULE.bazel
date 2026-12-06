@@ -53,17 +53,17 @@ bazel_dep(name = "rules_rust", version = "0.74.0.envoy.1")
 # envoy), but envoy.bazelrc references it unqualified. Version must match
 # envoy's own MODULE.bazel.
 bazel_dep(name = "zlib-ng", version = "2.3.3.bcr.2")
-bazel_dep(name = "envoy_toolshed", version = "0.5.30.envoy")
+bazel_dep(name = "envoy_toolshed", version = "0.5.31.envoy")
 
 bazel_dep(name = "googletest", version = "1.18.0.bcr.1", dev_dependency = True)
 
 # 1. Determine SHA256 `wget https://github.com/envoyproxy/envoy/archive/$COMMIT.tar.gz && sha256sum $COMMIT.tar.gz`
 # 2. Update .bazelversion, envoy.bazelrc, ENVOY_VERSION.txt and .bazelrc if needed.
 #
-# Commit date: 2026-12-05
-ENVOY_SHA = "4bbcc4499686651d71312cd15d47655c01345f05"
+# Commit date: 2026-12-06
+ENVOY_SHA = "c7806241222ae09952f0251621e41c28a4bc8b85"
 
-ENVOY_SHA256 = "a1dec5cb630e6b1336e50fdf283b92991c44e76d520b19897ddc368098a667b3"
+ENVOY_SHA256 = "bbf6eaf39a0ae6eb31e69c21f28c9ab9db223ad994af4726a49101850c5d8a87"
 
 ENVOY_ORG = "envoyproxy"
 
