@@ -79,6 +79,11 @@ gen-check:
 
 test:
 	bazel $(BAZEL_STARTUP_ARGS) build $(BAZEL_BUILD_ARGS) $(BAZEL_CONFIG_CURRENT) -- $(TEST_ENVOY_TARGET)
+	bazel $(BAZEL_STARTUP_ARGS) test $(BAZEL_BUILD_ARGS) $(BAZEL_CONFIG_CURRENT) -- \
+	  //source/extensions/filters/network/hbone:hbone_test \
+	  //source/extensions/filters/network/hbone:pool_test \
+	  //source/extensions/filters/network/hbone:hbone_integration_test \
+	  @envoy//contrib/istio/filters/network/peer_metadata/test:peer_metadata_test
 	if [ -n "$(E2E_TEST_TARGETS)" ]; then \
 	  env ENVOY_DEBUG=$(TEST_ENVOY_DEBUG) ENVOY_PATH=$(shell bazel $(BAZEL_STARTUP_ARGS) info $(BAZEL_BUILD_ARGS) $(BAZEL_CONFIG_CURRENT) bazel-bin)/envoy $(E2E_TEST_ENVS) GO111MODULE=on go test -timeout 30m $(E2E_TEST_FLAGS) $(E2E_TEST_TARGETS); \
 	fi

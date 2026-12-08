@@ -1,0 +1,9 @@
+diff --git a/contrib/istio/filters/network/peer_metadata/source/peer_metadata.cc b/contrib/istio/filters/network/peer_metadata/source/peer_metadata.cc
+--- a/contrib/istio/filters/network/peer_metadata/source/peer_metadata.cc
++++ b/contrib/istio/filters/network/peer_metadata/source/peer_metadata.cc
+@@ -38,3 +38,4 @@ bool allowedInternalListener(const Network::Address::Instance& address) {
+   return *name == "connect_originate" || *name == "inner_connect_originate" ||
+-         *name == "internal_outbound";
++         *name == "connect_originate_hbone_adapter" ||
++         *name == "inner_connect_originate_hbone_adapter" || *name == "internal_outbound";
+ }
