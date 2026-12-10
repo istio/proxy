@@ -1,0 +1,21 @@
+diff --git a/contrib/istio/filters/network/peer_metadata/source/peer_metadata.cc b/contrib/istio/filters/network/peer_metadata/source/peer_metadata.cc
+--- a/contrib/istio/filters/network/peer_metadata/source/peer_metadata.cc
++++ b/contrib/istio/filters/network/peer_metadata/source/peer_metadata.cc
+@@ -38,3 +38,4 @@ bool allowedInternalListener(const Network::Address::Instance& address) {
+   return *name == "connect_originate" || *name == "inner_connect_originate" ||
+-         *name == "internal_outbound";
++         *name == "connect_originate_hbone_adapter" ||
++         *name == "inner_connect_originate_hbone_adapter" || *name == "internal_outbound";
+ }
+@@ -269,7 +270,10 @@ bool UpstreamFilter::disableDiscovery() const {
+     return true;
+   }
+ 
+-  if (discoveryDisabled(*host->metadata()) || discoveryDisabled(host->cluster().metadata())) {
++  // Hosts built from endpoints without metadata have no metadata object.
++  const auto& host_metadata = host->metadata();
++  if ((host_metadata != nullptr && discoveryDisabled(*host_metadata)) ||
++      discoveryDisabled(host->cluster().metadata())) {
+     ENVOY_LOG(trace, "Peer metadata discovery explicitly disabled via metadata");
+     return true;
+   }
