@@ -60,10 +60,10 @@ bazel_dep(name = "googletest", version = "1.18.0.bcr.1", dev_dependency = True)
 # 1. Determine SHA256 `wget https://github.com/envoyproxy/envoy/archive/$COMMIT.tar.gz && sha256sum $COMMIT.tar.gz`
 # 2. Update .bazelversion, envoy.bazelrc, ENVOY_VERSION.txt and .bazelrc if needed.
 #
-# Commit date: 2026-12-11
-ENVOY_SHA = "d554fc4cf749491982ba37845e5b5f53b3d52ce9"
+# Commit date: 2026-12-12
+ENVOY_SHA = "eec038d5b7b82da90650c02c99e4074b15b46c98"
 
-ENVOY_SHA256 = "3cad674eee08546f65a16cd38b580705d753a80d5c8f2a716c0e4e8355746ee4"
+ENVOY_SHA256 = "1a182cb11f371d3a22b16b37d3d73f99d3cbda620dc3dd1d807478e1a1bf73c4"
 
 ENVOY_ORG = "envoyproxy"
 
