@@ -36,6 +36,7 @@ envoy_cc_binary(
     name = "envoy",
     repository = "@envoy",
     deps = [
+        "//source/extensions/filters/network/hbone:upstream_config",
         "@envoy//source/exe:envoy_main_entry_lib",
     ] + select({
         "@envoy//bazel:using_openssl": [],
