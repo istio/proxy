@@ -473,6 +473,18 @@ ENVOY_EXTENSIONS = {
 
     "envoy.http.injected_credentials.generic":              "//source/extensions/http/injected_credentials/generic:config",
     "envoy.http.injected_credentials.oauth2":               "//source/extensions/http/injected_credentials/oauth2:config",
+
+    #
+    # Certificate selectors
+    #
+
+    "envoy.tls.certificate_selectors.on_demand_secret":    "//source/extensions/transport_sockets/tls/cert_selectors/on_demand:config",
+
+    #
+    # Certificate mappers
+    #
+    "envoy.tls.certificate_mappers.static_name":            "//source/extensions/transport_sockets/tls/cert_mappers/static_name:config",
+    "envoy.tls.certificate_mappers.sni":                    "//source/extensions/transport_sockets/tls/cert_mappers/sni:config",
 }
 
 ENVOY_CONTRIB_EXTENSIONS = {
