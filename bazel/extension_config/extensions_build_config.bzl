@@ -119,6 +119,7 @@ ENVOY_EXTENSIONS = {
     "envoy.filters.http.body_size_limit":               "//source/extensions/filters/http/body_size_limit:config",
     "envoy.filters.http.buffer":                        "//source/extensions/filters/http/buffer:config",
     "envoy.filters.http.cache":                         "//source/extensions/filters/http/cache:config",
+    "envoy.filters.http.cache_v2":                      "//source/extensions/filters/http/cache_v2:config",
     "envoy.filters.http.cdn_loop":                      "//source/extensions/filters/http/cdn_loop:config",
     "envoy.filters.http.compressor":                    "//source/extensions/filters/http/compressor:config",
     "envoy.filters.http.cors":                          "//source/extensions/filters/http/cors:config",
@@ -299,8 +300,10 @@ ENVOY_EXTENSIONS = {
     #
     # CacheFilter plugins
     #
-    "envoy.extensions.http.cache.file_system_http_cache":   "//source/extensions/http/cache/file_system_http_cache:config",
-    "envoy.extensions.http.cache.simple":                   "//source/extensions/http/cache/simple_http_cache:config",
+    "envoy.extensions.http.cache.file_system_http_cache":       "//source/extensions/http/cache/file_system_http_cache:config",
+    "envoy.extensions.http.cache.simple":                       "//source/extensions/http/cache/simple_http_cache:config",
+    "envoy.extensions.http.cache_v2.file_system_http_cache":    "//source/extensions/http/cache_v2/file_system_http_cache:config",
+    "envoy.extensions.http.cache_v2.simple":                    "//source/extensions/http/cache_v2/simple_http_cache:config",
 
     #
     # Internal redirect predicates
