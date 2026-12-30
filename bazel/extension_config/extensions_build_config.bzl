@@ -559,7 +559,6 @@ ENVOY_CONTRIB_EXTENSIONS = {
     # Peak EWMA Loadbalancer
     #
     "envoy.load_balancing_policies.peak_ewma":                  "//contrib/peak_ewma/load_balancing_policies/source:config",
-    "envoy.filters.http.peak_ewma":                             "//contrib/peak_ewma/filters/http/source:config",
 }
 
 
@@ -578,7 +577,6 @@ ISTIO_ENABLED_CONTRIB_EXTENSIONS = [
     # FIXME: https://github.com/istio/istio/issues/60485
     # "envoy.network.connection_balance.dlb",
     "envoy.load_balancing_policies.peak_ewma",
-    "envoy.filters.http.peak_ewma",
     "envoy.filters.network.metadata_exchange",
     "envoy.filters.network.peer_metadata",
     "envoy.filters.http.alpn",
